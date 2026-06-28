@@ -1,0 +1,280 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: #06c996;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.container {
+  width: 900px;
+  max-width: 95%;
+  height: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.avatar-section {
+  width: 40%;
+  height: 100%;
+  position: relative;
+}
+
+.form-section {
+  width: 430px;
+  color: white;
+  text-align: center;
+}
+
+.form-section h2 {
+  font-size: 30px;
+  font-weight: 400;
+  margin-bottom: 12px;
+}
+
+.form-section p {
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+.input-group {
+  width: 100%;
+  height: 48px;
+  background: white;
+  border-radius: 5px;
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+  padding: 0 18px;
+}
+
+.input-group input {
+  width: 100%;
+  border: none;
+  outline: none;
+  margin-left: 12px;
+  font-size: 14px;
+}
+
+.icon {
+  font-size: 18px;
+}
+
+.btn-next {
+  width: 100%;
+  height: 50px;
+  background: black;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+/* AVATAR */
+
+.character {
+  width: 160px;
+  height: 250px;
+  position: absolute;
+  left: 80px;
+  bottom: 80px;
+  z-index: 50;
+  transform-origin: center bottom;
+  animation: avatarBounce 1s infinite alternate ease-in-out;
+}
+
+.character::after {
+  content: "";
+  width: 95px;
+  height: 18px;
+  background: rgba(0, 0, 0, 0.25);
+  position: absolute;
+  left: 50%;
+  bottom: -18px;
+  transform: translateX(-50%);
+  border-radius: 50%;
+  filter: blur(5px);
+  z-index: -1;
+}
+
+.head {
+  width: 78px;
+  height: 78px;
+  background: #ffd1a6;
+  border-radius: 50%;
+  position: absolute;
+  top: 0;
+  left: 41px;
+  z-index: 10;
+}
+
+.hair {
+  width: 76px;
+  height: 35px;
+  background: #191919;
+  border-radius: 45px 45px 18px 18px;
+  position: absolute;
+  top: -6px;
+  left: 1px;
+}
+
+.eye {
+  width: 9px;
+  height: 9px;
+  background: #111;
+  border-radius: 50%;
+  position: absolute;
+  top: 38px;
+}
+
+.eye-left {
+  left: 24px;
+}
+
+.eye-right {
+  right: 24px;
+}
+
+.mouth {
+  width: 28px;
+  height: 13px;
+  border-bottom: 4px solid #b23b3b;
+  border-radius: 0 0 20px 20px;
+  position: absolute;
+  top: 52px;
+  left: 25px;
+}
+
+.neck {
+  width: 24px;
+  height: 22px;
+  background: #ffd1a6;
+  position: absolute;
+  top: 70px;
+  left: 68px;
+  z-index: 4;
+}
+
+.body-avatar {
+  width: 80px;
+  height: 100px;
+  background: #1d3557;
+  border-radius: 40px 40px 20px 20px;
+  position: absolute;
+  top: 86px;
+  left: 40px;
+  z-index: 5;
+}
+
+.body-avatar::before {
+  content: "";
+  width: 32px;
+  height: 55px;
+  background: white;
+  position: absolute;
+  top: 12px;
+  left: 24px;
+  border-radius: 0 0 16px 16px;
+}
+
+.arm {
+  width: 23px;
+  height: 90px;
+  background: #ffd1a6;
+  border-radius: 20px;
+  position: absolute;
+  top: 96px;
+  z-index: 3;
+  transform-origin: top center;
+}
+
+.left-arm {
+  left: 25px;
+  animation: leftArmMove 0.7s infinite alternate ease-in-out;
+}
+
+.right-arm {
+  right: 25px;
+  animation: rightArmMove 0.7s infinite alternate ease-in-out;
+}
+
+.leg {
+  width: 27px;
+  height: 82px;
+  background: #111;
+  border-radius: 18px;
+  position: absolute;
+  top: 172px;
+  z-index: 2;
+  transform-origin: top center;
+}
+
+.left-leg {
+  left: 50px;
+  animation: leftLegMove 0.7s infinite alternate ease-in-out;
+}
+
+.right-leg {
+  right: 50px;
+  animation: rightLegMove 0.7s infinite alternate ease-in-out;
+}
+
+@keyframes avatarBounce {
+  from {
+    transform: translateY(0) rotate(-2deg);
+  }
+
+  to {
+    transform: translateY(-12px) rotate(2deg);
+  }
+}
+
+@keyframes leftArmMove {
+  from {
+    transform: rotate(35deg);
+  }
+
+  to {
+    transform: rotate(-25deg);
+  }
+}
+
+@keyframes rightArmMove {
+  from {
+    transform: rotate(-35deg);
+  }
+
+  to {
+    transform: rotate(25deg);
+  }
+}
+
+@keyframes leftLegMove {
+  from {
+    transform: rotate(12deg);
+  }
+
+  to {
+    transform: rotate(-8deg);
+  }
+}
+
+@keyframes rightLegMove {
+  from {
+    transform: rotate(-12deg);
+  }
+
+  to {
+    transform: rotate(8deg);
+  }
+}

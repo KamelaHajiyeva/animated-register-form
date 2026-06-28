@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Formulário de Registro Animado</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+  <div class="container">
+
+    <div class="avatar-section">
+      <div class="character" id="character">
+
+        <div class="head">
+          <div class="hair"></div>
+          <div class="eye eye-left"></div>
+          <div class="eye eye-right"></div>
+          <div class="mouth"></div>
+        </div>
+
+        <div class="neck"></div>
+        <div class="body-avatar"></div>
+
+        <div class="arm left-arm"></div>
+        <div class="arm right-arm"></div>
+
+        <div class="leg left-leg"></div>
+        <div class="leg right-leg"></div>
+
+      </div>
+    </div>
+
+    <div class="form-section">
+      <h2>Register Now</h2>
+      <p>Fill in this form to participate in our online workshop</p>
+
+      <form id="registerForm">
+        <div class="input-group">
+          <span class="icon">👤</span>
+          <input type="text" placeholder="Username" required>
+        </div>
+
+        <div class="input-group">
+          <span class="icon">🔒</span>
+          <input type="password" placeholder="Password" required>
+        </div>
+
+        <button type="submit" class="btn-next">NEXT</button>
+      </form>
+    </div>
+
+  </div>
+
+  <script src="https://unpkg.com/gsap@3/dist/gsap.min.js"></script>
+  <script src="./script.js"></script>
+</body>
+</html>
